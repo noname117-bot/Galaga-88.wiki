@@ -1,3 +1,4 @@
+Analisis## 
 - Dificultad
 - Items
 - Power-ups
