@@ -12,7 +12,7 @@ Sus características han sido significativamente mejoradas desde los anteriores 
 ***
 
 ## Índice
-1. Análisis General
+1. 
 * Perfil Tecnico
 * Historia del juego
 
