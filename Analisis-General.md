@@ -1,0 +1,2 @@
+- Genero
+- Juegos similares
