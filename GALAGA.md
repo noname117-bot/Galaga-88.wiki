@@ -13,25 +13,14 @@ Sus características han sido significativamente mejoradas desde los anteriores 
 
 ## Índice
 1. [Análisis General](https://github.com/noname117-bot/Space_Invaders/wiki/Analisis-General)
-* Perfil Tecnico
-* Historia del juego
 
 2. [Diseño](https://github.com/noname117-bot/Space_Invaders/wiki/Dise%C3%B1o)
-* Estructura Narrativa
-* Analisis de cada nivel
-* Gameplay
-* Controles
 
 3. [UI](https://github.com/noname117-bot/Space_Invaders/wiki/UI)
-* Menus
-* HUD analisis
-* Sprites 
-
+ 
 4. [Audio](https://github.com/noname117-bot/Space_Invaders/wiki/Audio)
-* Musica
-* Fx
 
-5. Arte
+5. [Arte](https://github.com/noname117-bot/Space_Invaders/wiki/Arte)
 
 
  
