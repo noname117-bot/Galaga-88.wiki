@@ -1,2 +1,4 @@
-- Genero
-- Juegos similares
+## - Genero
+
+
+## - Juegos similares
