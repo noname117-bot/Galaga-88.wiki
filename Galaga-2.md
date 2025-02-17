@@ -13,23 +13,23 @@ Sus características han sido significativamente mejoradas desde los anteriores 
 
 ## Índice
 1. Análisis General
-> Perfil Tecnico
-> Historia del juego
+* Perfil Tecnico
+* Historia del juego
 
 2. Diseño
-> Estructura Narrativa
-> Analisis de cada nivel
-> Gameplay
-> Controles
+* Estructura Narrativa
+* Analisis de cada nivel
+* Gameplay
+* Controles
 
 3. UI
-> Menus
-> HUD analisis
-> Sprites 
+* Menus
+* HUD analisis
+* Sprites 
 
 4. Audio
-> Musica
-> Fx
+* Musica
+* Fx
 
 5. Arte
 
