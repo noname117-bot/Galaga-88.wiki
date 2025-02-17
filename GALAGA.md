@@ -27,7 +27,7 @@ Sus características han sido significativamente mejoradas desde los anteriores 
 * HUD analisis
 * Sprites 
 
-4. Audio
+4. [Audio](https://github.com/noname117-bot/Space_Invaders/wiki/Audio)
 * Musica
 * Fx
 
