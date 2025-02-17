@@ -16,7 +16,7 @@ Sus características han sido significativamente mejoradas desde los anteriores 
 * Perfil Tecnico
 * Historia del juego
 
-2. Diseño
+2. [Diseño](https://github.com/noname117-bot/Space_Invaders/wiki/Dise%C3%B1o)
 * Estructura Narrativa
 * Analisis de cada nivel
 * Gameplay
