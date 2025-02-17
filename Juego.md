@@ -1,1 +1,0 @@
-Descripcion de las mecanicas de como el jugador juega
