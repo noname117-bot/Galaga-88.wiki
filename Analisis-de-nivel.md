@@ -1,5 +1,5 @@
 - Dificultad
--Items
+- Items
 - Power-ups
 - Enemigos
 - Jfe final
