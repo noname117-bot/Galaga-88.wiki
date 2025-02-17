@@ -12,7 +12,7 @@ Sus características han sido significativamente mejoradas desde los anteriores 
 ***
 
 ## Índice
-1. 
+1. [Análisis General](https://github.com/noname117-bot/Space_Invaders/wiki/Analisis-General)
 * Perfil Tecnico
 * Historia del juego
 
