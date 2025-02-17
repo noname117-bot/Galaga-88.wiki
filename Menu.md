@@ -1,1 +1,0 @@
-Introduccion, puntos, comienzo y final del juego
