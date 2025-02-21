@@ -8,8 +8,8 @@
 
 Galaga 2 is a 1987 shooter arcade game created by  Namco, and is the third sequel of  Galaxian, follow by Galaga and Gaplus. 
 
-The features improve significantly better since the last series's game, including the background, enemies, and the details of the starship
-
+The features improve significantly better since the last series's game, including the background, enemies, and the details of the starship. 
+The principal objecitve is control a starship to confront an swarm of aliens that attacks us with bombs and acting as kamikaze. 
 
 ![image](https://github.com/user-attachments/assets/a49cbbdf-34b7-4c8f-9a7d-676b1e08bf3a)
 
