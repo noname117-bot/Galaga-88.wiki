@@ -1,12 +1,11 @@
 
-
 ## **Titulo del juego**
 ![image](https://github.com/user-attachments/assets/b1062289-09c6-481a-818b-d21dea9c29d5)
 
 
 ***
 
-Galaga 2 is a 1987 shooter arcade game created by  Namco, and is the third sequel of  Galaxian, follow by Galaga and Gaplus. 
+Galaga 2 release in 1987 shooter arcade game created by  Namco, and is the third sequel of  Galaxian, follow by Galaga and Gaplus. 
 
 The features improve significantly better since the last series's game, including the background, enemies, and the details of the starship. 
 The principal objective is control a starship to confront an swarm of aliens that attacks us with bombs and acting as kamikaze. Furthermore there are a "Galaga Boss". 
@@ -16,6 +15,17 @@ The principal objective is control a starship to confront an swarm of aliens tha
 
 
 ***
+## Team Members
+* Luana 
+(cuenta github)
+
+* Aidan
+(cuenta github)
+
+* Montserrat
+(cuenta github)
+
+
 
 ## Índice
 1. [Análisis General](https://github.com/noname117-bot/Space_Invaders/wiki/Analisis-General)
