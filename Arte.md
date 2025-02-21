@@ -4,3 +4,6 @@ Galaga use CRT fixed colors for the monitor completely determined the game's vis
 
 ## Sprites
 ## Level Art
+
+On the principal screen the first is the animation the starship on the space continue to see the first level, the enemies and the starship, the contrast of the colors lets us see where are us, and know who kill. 
+The colors of the enemies are the principals colors, the red, yellow and blue, ant the starship is distinguished by a metallic color, and only a black background with some objects whites as stars. 
