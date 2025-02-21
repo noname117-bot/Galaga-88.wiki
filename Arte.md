@@ -2,10 +2,11 @@
 Galaga use CRT fixed colors for the monitor completely determined the game's visual style. This game is visually a classic arcade game in the 1980s. 
 
 ## Covers
-The next cover is Japanese for Namcot 
+The nexts cover are Japanase, but the firs cover is advertised the game, and the second one is for the nintendo. The aesthetic is very 
 
-![image](https://github.com/user-attachments/assets/1d24982b-3470-4a31-855a-716292c54e25)
+![163152-galaga-88-turbografx-16-front-cover](https://github.com/user-attachments/assets/e35b7c27-0ddd-48d2-8b8f-2140a730c10d)
 
+![dhlr4ne-b18330fe-7852-4a87-93b6-014c5861c111](https://github.com/user-attachments/assets/6bfbd15d-a28b-454d-844d-8f1445d66cd2)
 
 ## Sprites
 ## Level Art
