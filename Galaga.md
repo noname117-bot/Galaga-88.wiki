@@ -6,9 +6,13 @@
 
 ***
 
-Galaga 2 es un juego del 1987 creado por Namco, es la tercera secuela de Galaxian, seguido de Galaga y Gaplus. 
+Galaga 2 is a 1987 shooter arcade game created by  Namco, and is the third sequel of  Galaxian, follow by Galaga and Gaplus. 
 
-Sus características han sido significativamente mejoradas desde los anteriores juegos de la serie, incluido el entorno, los enemigos y los detalles de la nave.
+The features improve significantly better since the last series's game, including the background, enemies, and the details of the starship
+
+
+![image](https://github.com/user-attachments/assets/a49cbbdf-34b7-4c8f-9a7d-676b1e08bf3a)
+
 
 
 ***
