@@ -5,7 +5,7 @@
 
 ***
 
-Galaga 2 release in 1987 shooter arcade game created by  Namco, and is the third sequel of  Galaxian, follow by Galaga and Gaplus. 
+Galaga 2 is a Japanese shoot'em up arcade game released in 1987  created by  Namco, and is the third sequel of  Galaxian, follow by Galaga and Gaplus. 
 
 The features improve significantly better since the last series's game, including the background, enemies, and the details of the starship. 
 The principal objective is control a starship to confront an swarm of aliens that attacks us with bombs and acting as kamikaze. Furthermore there are a "Galaga Boss". 
