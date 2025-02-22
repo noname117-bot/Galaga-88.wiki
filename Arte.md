@@ -1,15 +1,21 @@
-## Mood Analysis
+## Mood Analysis and Concept Art
 
 We weren’t able to identify a specific concept or style for Galaga 88/90, but however we can observe elements during the video game of its concept art. We observe that it was an evolution of the first game of Galaga, featuring enhanced better visuals and a notable shift towards a more colorful palette.
 
 These changes are most evident in the vibrant colors used for the enemies, with primary tones of red and yellow that make them appear brighter. The overall visuals still retain the essence of the sci-fi, creating a futuristic atmosphere.
 
-## Covers
-The nexts cover are Japanase, but the firs cover is advertised the game, and the second one is for the nintendo. The aesthetic is very 
 
-![163152-galaga-88-turbografx-16-front-cover](https://github.com/user-attachments/assets/e35b7c27-0ddd-48d2-8b8f-2140a730c10d)
+***
 
-![dhlr4ne-b18330fe-7852-4a87-93b6-014c5861c111](https://github.com/user-attachments/assets/6bfbd15d-a28b-454d-844d-8f1445d66cd2)
+## Flyers
+The next two images are flyers, one from the USA and the other from Japan. In addition, we also have the Japanese flyer back of Galaga 88/90. 
+
+![usa-flyer-galaga--88](https://github.com/user-attachments/assets/07a224b3-c567-413d-ae70-a086467bef52)
+> USA FLYER
+
+![japanese-flyer-galaga--88](https://github.com/user-attachments/assets/99c6f687-c7f2-4ba3-a96c-c9fd5f37f61d)
+![japanese-flyer-back-galaga--88](https://github.com/user-attachments/assets/a4dfcc3c-9132-4400-ab4a-fe15cd56ac12)
+> JAPANESE FLYER 
 
 ## Sprites
 ## Level Art
