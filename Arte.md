@@ -1,5 +1,8 @@
 ## Mood Analysis
-Galaga use CRT fixed colors for the monitor completely determined the game's visual style. This game is visually a classic arcade game in the 1980s. 
+
+We weren’t able to identify a specific concept or style for Galaga 88/90, but however we can observe elements during the video game of its concept art. We observe that it was an evolution of the first game of Galaga, featuring enhanced better visuals and a notable shift towards a more colorful palette.
+
+These changes are most evident in the vibrant colors used for the enemies, with primary tones of red and yellow that make them appear brighter. The overall visuals still retain the essence of the sci-fi, creating a futuristic atmosphere.
 
 ## Covers
 The nexts cover are Japanase, but the firs cover is advertised the game, and the second one is for the nintendo. The aesthetic is very 
