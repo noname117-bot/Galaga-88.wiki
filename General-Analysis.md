@@ -7,6 +7,7 @@ As similar games we have:
 - Galaxian (1979)
 - Galaga (1981)
 - Gyruss (1983)
+
 Then there are games inspired by Galaga '90:
 - Super Stardust HD (2007)
 - Geometry Wars: Retro Evolved (2005)
