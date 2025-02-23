@@ -18,11 +18,17 @@ The next two images are flyers, one from the USA and the other from Japan. In ad
 > JAPANESE FLYER 
 
 ## Sprites
+The sprites have been created using Aseprite, and they are separated into categories: Player, Enemies, Explosions, and Effects.
+
+* This file contains the player sprites, including the main ship and its states.
+
+* This file contains the levels and the final boss.
+
+* Finally, this file contains the explosions and effects, such as animations for when a ship or enemy is destroyed, among others.
+
 ## Level Art
 
-On the principal screen the first is the animation the starship on the space continue to see the first level, the enemies and the starship, the contrast of the colors lets us see where are us, and know who kill. 
+At the beginning of the game, a brief animation plays where the ship takes off from the bottom of the screen against a starry space background that remains static.
 
-The colors of the enemies are the principals colors, the red, yellow and blue, ant the starship is distinguished by a metallic color, and only a black background with some objects gray and blue as stars or others materials, but on the next levels we find at the background some planets. 
-
-
+After the takeoff, a short transition effect occurs where the ship disappears momentarily, leaving only the space visible on screen. A few seconds later, the ship reappears in its initial position in space, and finally, the announcement for the first level is displayed on the screen.
 
