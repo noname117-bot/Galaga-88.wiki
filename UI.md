@@ -6,5 +6,22 @@ When starting the game, the title screen displays several options for the player
 - Start Game (Start a new game from level 1)
 - Options (Allows you to customize some aspects of the game)
 - High Scores (Shows the highest score recorded)
+
+2. Next we find the options menu, this menu offers some basic settings to adjust the gaming experience.
+It has the following options:
+- Difficulty (Allows you to select between different difficulty levels)
+- Number of initial lives (You can choose how many lives the player starts with)
+- Controls (Possibility of changing the shooting and movement buttons)
+- Sound and music (Can be activated or deactivated)
+
+3. Heads-Up Display (HUD)
+While the player is playing, the interface displays important information.
+- Player Score (Shows the total amount of points accumulated)
+- High Score (Shows the highest score achieved)
+- Remaining Lives (Represented by ship icons at the bottom of the screen)
+- Current Level (Indicates which round you are currently playing)
+Ship Status (Visually shows if the ship is fused (Double or Triple))
+![image](https://github.com/user-attachments/assets/02ffd5e6-2f30-4529-aace-cfe4f73b4074)
+
 ## HUD analisis
 ## Sprites
