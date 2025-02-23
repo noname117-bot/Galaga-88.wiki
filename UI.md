@@ -21,7 +21,15 @@ While the player is playing, the interface displays important information.
 - Remaining Lives (Represented by ship icons at the bottom of the screen)
 - Current Level (Indicates which round you are currently playing)
 Ship Status (Visually shows if the ship is fused (Double or Triple))
+
 ![image](https://github.com/user-attachments/assets/02ffd5e6-2f30-4529-aace-cfe4f73b4074)
+
+4. And finally we have the game over menu
+When you lose all your lives, a screen appears with several options.
+- Final Score (Shows the total points you got in the game)
+- High Score Entry (If you got a high score, you can enter your initials)
+- Continue (Option to continue from the last level you played (if you have credits))
+- Return to Title Screen (Return to the main menu)
 
 ## HUD analisis
 ## Sprites
