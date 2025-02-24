@@ -33,3 +33,7 @@ When you lose all your lives, a screen appears with several options.
 
 ## HUD analisis
 ## Sprites
+Los sprites en galaga '90 cumplen varias funciones clave para satisfacer al jugador. Estos sprites incluyen elemetos visuales que muestran informacion del juego sin interferir con la función principal.
+Hay de algunos importantes, como por ejemplo:
+- Puntuación y vidas: en la parte superior se muestran los puntos que obtiene el jugador. También se incluye un contador de vidas restantes que tienen forma de naves pequeñas, normalmente están en la esquina inferior del lado izquierdo.
+- Nivel: 
