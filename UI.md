@@ -33,7 +33,10 @@ When you lose all your lives, a screen appears with several options.
 
 ## HUD analisis
 ## Sprites
-Los sprites en galaga '90 cumplen varias funciones clave para satisfacer al jugador. Estos sprites incluyen elemetos visuales que muestran informacion del juego sin interferir con la función principal.
-Hay de algunos importantes, como por ejemplo:
-- Puntuación y vidas: en la parte superior se muestran los puntos que obtiene el jugador. También se incluye un contador de vidas restantes que tienen forma de naves pequeñas, normalmente están en la esquina inferior del lado izquierdo.
-- Nivel: 
+The sprites in galaga '90 fulfill several key functions to satisfy the player. These sprites include visual elements that display game information without interfering with the main function.
+There are some important ones, such as:
+- Score and lives: the points the player obtains are shown at the top. Also included is a remaining life counter that is shaped like small ships, usually in the lower left corner.
+- Level: Galaga '90 introduces a level system based on dimensions. It is shown on the screen at key moments, such as when changing dimensions after completing a series of levels. 
+- Fused Ship Energy: When the player obtains a double or triple ship, an indicator is displayed to help visualize its status.
+- Power-Ups and Bonuses: Some power-ups or bonuses can be represented with small icons or effects in the interface.
+- Status messages: Indicators such as "Ready", "Stage Start", "Bonus Stage" appear as sprites on the main screen.
