@@ -32,3 +32,17 @@ At the beginning of the game, a brief animation plays where the ship takes off f
 
 After the takeoff, a short transition effect occurs where the ship disappears momentarily, leaving only the space visible on screen. A few seconds later, the ship reappears in its initial position in space, and finally, the announcement for the first level is displayed on the screen.
 
+### Stage 1 
+
+When the stage 1 starts, the starship goes to the initial position, later the first enemies start to appear on the edges and going to the central position at least appears more enemies to attack the starship. 
+Other feature that is notable is on the right corner a tiny sign that means on what level we are, but on the left side we find two starships, in that case only player, if we play as two players we only find a one starship. 
+The background as the same as the principal animation, we find another object to give more profundity to the screen and more credibility to the history of the game. 
+
+
+### Stage 2
+
+
+
+
+
+
