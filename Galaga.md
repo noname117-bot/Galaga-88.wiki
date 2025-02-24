@@ -16,13 +16,13 @@ The principal objective is control a starship to confront an swarm of aliens tha
 
 ***
 ## Team Members
-* Luana 
+* Luana Alemán 
 (cuenta github)
 
-* Aidan
+* Aidan Albero
 (cuenta github)
 
-* Montserrat
+* Montserrat Medina
 (cuenta github)
 
 
