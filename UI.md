@@ -32,6 +32,8 @@ When you lose all your lives, a screen appears with several options.
 - Return to Title Screen (Return to the main menu)
 
 ## HUD analysis
+El HUD del juego es simple y proporciona información esencial al jugador sin distraerlo de la acción en pantalla. Los elementos principales son:
+- 
 ## Sprites
 The sprites in galaga '90 fulfill several key functions to satisfy the player. These sprites include visual elements that display game information without interfering with the main function.
 There are some important ones, such as:
