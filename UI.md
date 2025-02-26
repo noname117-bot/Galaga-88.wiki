@@ -32,8 +32,14 @@ When you lose all your lives, a screen appears with several options.
 - Return to Title Screen (Return to the main menu)
 
 ## HUD analysis
-El HUD del juego es simple y proporciona información esencial al jugador sin distraerlo de la acción en pantalla. Los elementos principales son:
-- 
+
+The game's HUD is simple and provides essential information to the player without distracting from the action on screen. The main elements are:
+- Score and High Score: Located at the top of the screen and indicates the player's current score and the best score achieved. It incentivizes the player to improve and set new records.
+- Remaining Lives: Located at the bottom left corner and indicates how many ships the player has left before losing the game. It helps manage risks and plan strategies.
+- Current Level: Usually located at the bottom center and shows the number of the phase the player is currently on. It also allows the player to see the progress during the game.
+- Dual Ship Indicator (if applicable): Appears when ship merging is activated and indicates that the player has achieved a dual ship upgrade. It helps the player visualize a strategy for having more firepower.
+- Temporary Visual Cues: Displayed on screen based on context (e.g. "Ready" before starting) and communicate important events. Keeps the player engaged without interrupting the action.
+
 ## Sprites
 The sprites in galaga '90 fulfill several key functions to satisfy the player. These sprites include visual elements that display game information without interfering with the main function.
 There are some important ones, such as:
