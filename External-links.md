@@ -4,3 +4,4 @@
 - e-Squad. "La evolución del género Shooter en Videojuegos". 
 - Cokitps. "Space Invaders 1978". https://www.cokitos.com/space-invaders-1978/
 - RetroGames. "Galaxian - Nintendo NES system". https://www.retrogames.cz/play_019-NES.php
+- Arcadeología. "Galaga". https://arcadeologia.es/es/maquinas/galaga-23.html
