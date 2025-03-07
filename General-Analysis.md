@@ -19,8 +19,10 @@ As similar games we have:
 
 ![image](https://github.com/user-attachments/assets/3d8347d8-5295-45a4-a36d-5ac791cda860)
 
-
 Then there are games inspired by Galaga '90:
-- Super Stardust HD (2007)
+- Super Stardust HD (2007)--> Super Stardust HD is a twin-stick shooter video game. The objective of the game is to pilot a spaceship around a planetary core, eliminating asteroids and various waves of enemies, while the player tries to survive increasingly challenging levels.
+
+![image](https://github.com/user-attachments/assets/03d6d494-7fcc-431b-ab10-5d0543f97355)
+
 - Geometry Wars: Retro Evolved (2005)
 - Sky Force Reloaded (2016)
