@@ -32,6 +32,8 @@ When you lose all your lives, a screen appears with several options.
 - High Score Entry (If you got a high score, you can enter your initials)
 - Continue (Option to continue from the last level you played (if you have credits))
 - Return to Title Screen (Return to the main menu)
+![Final score](https://github.com/user-attachments/assets/05dcf0d3-f5ad-4b4d-86f5-48c3dd4bb7dc)
+
 
 ## HUD analysis
 
