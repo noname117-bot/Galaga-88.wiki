@@ -11,7 +11,10 @@ As similar games we have:
 
 ![image](https://github.com/user-attachments/assets/317ca195-3c87-474d-a57a-c483a3bda515)
 
-- Galaga (1981)
+- Galaga (1981)--> It's a classic shooter gallery. In Galaga we control a ship located at the bottom of the screen, which can be moved from left to right, with its corresponding fire button.
+
+![image](https://github.com/user-attachments/assets/53cda41f-e3fa-436b-8369-f0985917e420)
+
 - Gyruss (1983)
 
 Then there are games inspired by Galaga '90:
