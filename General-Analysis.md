@@ -7,7 +7,10 @@ As similar games we have:
 
 ![image](https://github.com/user-attachments/assets/ec81b1eb-e276-42d1-98c4-11bf3e7e37df)
 
-- Galaxian (1979)
+- Galaxian (1979)-->  Galaxian is a 1979 fixed shooter arcade video game developed and published by Namco. The player assumes control of the Galaxip starfighter in its mission to protect Earth from waves of aliens. Gameplay involves destroying each formation of aliens, who dive down towards the player in an attempt to hit them.
+
+![image](https://github.com/user-attachments/assets/317ca195-3c87-474d-a57a-c483a3bda515)
+
 - Galaga (1981)
 - Gyruss (1983)
 
