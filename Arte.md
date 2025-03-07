@@ -46,6 +46,7 @@ Other feature that is notable is on the right corner a tiny sign that means on w
 The background as the same as the principal animation, we find another object to give more profundity to the screen and more credibility to the history of the game. 
 
 
+
 ### Stage 2
 
 On the second stage we have the same as the stage 1, but here we considered that the difficult maybe changes a little, as in the firs stage, the background and the sounds are identical, the animation also change, and some enemies too, on this stage we not find the purple enemy changed by another like the same form but one pixel more big and other color, yellow. If we pay attention at the corner right where we find the signs of on what level we are, we can see that we have two signs and not one, this signs changing at the next levels, but each tree level we don't fin this sign, that's because the third stage and the others is for a bonus. 
