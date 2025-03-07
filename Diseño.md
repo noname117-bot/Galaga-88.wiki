@@ -49,5 +49,5 @@ A medida que se avanza, los enemigos se vuelven más rápidos y agresivos los pa
 
 ## Controles
 
-Mueve la nave solo de izquierda a derecha en la parte inferior de la pantalla, no puedes moverte hacia arriba o abajo. Presionar el botón dispara un proyectil láser, solo puedes tener dos disparos en pantalla al mismo tiempo.
+Únicmanete se peude mover la nave solo de izquierda a derecha en la parte inferior de la pantalla, no puedes moverte hacia arriba o abajo. Presionar el botón de disparae dispara un proyectil láser, solo puedes tener dos disparos en pantalla al mismo tiempo.
 Si obtienes una nave doble al rescatar una nave capturada, puedes disparar dos proyectiles simultáneamente, aumentando el daño.
