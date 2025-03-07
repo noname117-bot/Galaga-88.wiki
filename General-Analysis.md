@@ -3,7 +3,9 @@ Galaga is a classic arcade shooter video game. This genre is all about eliminati
 
 ## - Similar Games
 As similar games we have:
-- Space Invaders (1978)
+- Space Invaders (1978)--> It's a classic 1978 arcade spaceship shooter game called Space Invaders. Destroy spaceships in space by shooting them and avoiding getting hit by enemies.
+![image](https://github.com/user-attachments/assets/ec81b1eb-e276-42d1-98c4-11bf3e7e37df)
+
 - Galaxian (1979)
 - Galaga (1981)
 - Gyruss (1983)
