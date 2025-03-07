@@ -28,4 +28,6 @@ Then there are games inspired by Galaga '90:
 
 ![image](https://github.com/user-attachments/assets/a30a2924-1115-4f78-89f1-5f0d331999e4)
 
-- Sky Force Reloaded (2016)
+- Sky Force Reloaded (2016)--> Sky Force Reloaded preserves the spirit of classic arcade shoot'em ups through a modern and innovative visual design. It is a vertical shooter in which you pilot a ship and must face waves of enemies, dodge projectiles and complete missions. As you progress, you can upgrade your ship with more powerful weapons, shields and special abilities.
+
+![image](https://github.com/user-attachments/assets/b056098a-be55-40f4-aaff-d2d766d8361d)
