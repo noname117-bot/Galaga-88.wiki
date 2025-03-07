@@ -29,6 +29,7 @@ Cuando una nave está intentando ser capturada y el jugador consigue derrotar a 
 Los enemigos en Galaga són variopintas y con distintas funciones, tamaños y colores. Los principales enemigos són las Bees (naves azules), las butterflies (naves rosas) y el Boss Galaga (el jefe). Las Bees, e mueven en patrones más sencillos que las mariposas, pero en niveles altos pueden volverse más agresivas. Las butterflies realizan ataques en picado con patrones predecibles, pero su velocidad aumenta en niveles avanzados, pueden usar un rayo tractor para capturar la nave del jugador, si la nave capturada es rescatada, el jugador obtiene una nave doble con más poder de ataque, 
 suelen estar en la parte superior de la formación enemiga y requieren dos disparos para ser eliminadas.
 
+
 - Jefe final:
 
 Es una gigantesca nave alienígena que parece ser el líder de los Galaga, tiene un diseño diferente al resto de las naves, con un aspecto más intimidante, puede cambiar de dimensión dependiendo de cómo juegue el jugador, al ser derrotado, da un mensaje, y dependiendo de la dimensión en la que estés, el final del juego cambia.
