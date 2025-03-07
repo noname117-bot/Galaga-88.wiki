@@ -24,5 +24,8 @@ Then there are games inspired by Galaga '90:
 
 ![image](https://github.com/user-attachments/assets/03d6d494-7fcc-431b-ab10-5d0543f97355)
 
-- Geometry Wars: Retro Evolved (2005)
+- Geometry Wars: Retro Evolved (2005)--> It's an old-school shooter, but reimagined for the 21st century with next-gen graphics and deep, modern gameplay mechanics. The mechanics are simple: you're a geometric "ship" trapped in a grid-like world where you face waves of deadly purple pinwheels, snakes, and red magnets. The goal is to survive long enough to reach a high score.
+
+![image](https://github.com/user-attachments/assets/a30a2924-1115-4f78-89f1-5f0d331999e4)
+
 - Sky Force Reloaded (2016)
