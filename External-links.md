@@ -8,4 +8,5 @@
 - Arcadeología. "Gyruss". https://arcadeologia.es/va/maquines/gyruss-25.html
 - Vandal. "Super Stardust HD PSN". https://vandal.elespanol.com/juegos/ps3/super-stardust-hd-psn/7096#p-41
 - Steam. "Geometry Wars: Retro Evolved". https://store.steampowered.com/app/8400/Geometry_Wars_Retro_Evolved/
-. Steam. "Sky Force Reloaded". https://store.steampowered.com/app/667600/Sky_Force_Reloaded/https://store.steampowered.com/app/667600/Sky_Force_Reloaded/
+- Steam. "Sky Force Reloaded". https://store.steampowered.com/app/667600/Sky_Force_Reloaded/https://store.steampowered.com/app/667600/Sky_Force_Reloaded/
+- Sayewonn. "Galaga ’90". https://www.classic-games.net/turbo-grafx-16/galaga-90/. 23/03/2022.
