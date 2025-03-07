@@ -29,22 +29,16 @@ Cuando una nave está intentando ser capturada y el jugador consigue derrotar a 
 Los enemigos en Galaga són variopintas y con distintas funciones, tamaños y colores. Los principales enemigos són las Bees (naves azules), las butterflies (naves rosas) y el Boss Galaga (el jefe). Las Bees, e mueven en patrones más sencillos que las mariposas, pero en niveles altos pueden volverse más agresivas. Las butterflies realizan ataques en picado con patrones predecibles, pero su velocidad aumenta en niveles avanzados, pueden usar un rayo tractor para capturar la nave del jugador, si la nave capturada es rescatada, el jugador obtiene una nave doble con más poder de ataque, 
 suelen estar en la parte superior de la formación enemiga y requieren dos disparos para ser eliminadas.
 
-| **Nivel** | **Enemigo**          | **Color**       | **Puntos (en formación)** | **Puntos (en ataque)** | **Comportamiento** |
-|-----------|----------------------|----------------|---------------------------|------------------------|--------------------|
-| 1         | **Boss Galaga**  | **Nivel** | **Enemigo**          | **Color**       | **Puntos (en formación)** | **Puntos (en ataque)** | **Comportamiento** |
-|-----------|----------------------|----------------|---------------------------|------------------------|--------------------|
-| 1         | **Boss Galaga**       | Verde/Azul     | 400 pts                   | 800 pts                | Usa rayo tractor para capturar la nave del jugador. Necesita 2 disparos para ser destruido. |
-| 1         | **Butterfly (Mariposa)** | Roja/Rosa     | 80 pts                    | 160 pts                | Se mueve en patrones de vuelo curvados y ataca en picado. |
-| 1         | **Bee (Abeja)**       | Azul           | 50 pts                    | 100 pts                | Más predecible, pero puede disparar mientras desciende. |
-| 2         | **Boss Galaga**       | Verde/Azul     | 400 pts                   | 800 pts                | Más agresivo, puede capturar la nave más rápido. |
-| 2         | **Butterfly (Mariposa)** | Roja/Rosa     | 80 pts                    | 160 pts                | Se mueve más rápido que en el nivel 1. |
-| 2         | **Bee (Abeja)**       | Azul           | 50 pts                    | 100 pts                | Aumenta la frecuencia de disparo al atacar en picado. |
-     | Verde/Azul     | 400 pts                   | 800 pts                | Usa rayo tractor para capturar la nave del jugador. Necesita 2 disparos para ser destruido. |
-| 1         | **Butterfly (Mariposa)** | Roja/Rosa     | 80 pts                    | 160 pts                | Se mueve en patrones de vuelo curvados y ataca en picado. |
-| 1         | **Bee (Abeja)**       | Azul           | 50 pts                    | 100 pts                | Más predecible, pero puede disparar mientras desciende. |
-| 2         | **Boss Galaga**       | Verde/Azul     | 400 pts                   | 800 pts                | Más agresivo, puede capturar la nave más rápido. |
-| 2         | **Butterfly (Mariposa)** | Roja/Rosa     | 80 pts                    | 160 pts                | Se mueve más rápido que en el nivel 1. |
-| 2         | **Bee (Abeja)**       | Azul           | 50 pts                    | 100 pts                | Aumenta la frecuencia de disparo al atacar en picado. |
+| Nivel | Enemigo          | Imagen | Color      | Puntos | Comportamiento |
+|-------|------------------|--------|------------|--------|----------------|
+| 1     | **Boss Galaga**  | ![Boss Galaga](https://example.com/boss_galaga.png) | Verde/Azul | 400-800 pts | Usa rayo tractor para capturar la nave del jugador. Necesita 2 disparos. |
+| 1     | **Bee (green)**    | ![Butterfly](https://example.com/butterfly.png) | Roja/Rosa | 400 pts | Se mueve en patrones curvados y ataca en picado. |
+| 1     | **Bee (yellow)**          | ![Bee](https://example.com/bee.png) | Azul | 50-100 pts | Puede disparar mientras desciende. |
+| 2     | **Boss Galaga**  | ![Boss Galaga](https://example.com/boss_galaga.png) | Verde/Azul | 400-800 pts | Más agresivo que en el nivel 1. Captura más rápido. |
+| 2     | **Butterfly**    | ![Butterfly](https://example.com/butterfly.png) | Roja/Rosa | 80-160 pts | Se mueve más rápido que en el nivel 1. |
+| 2     | **Bee**          | ![Bee](https://example.com/bee.png) | Azul | 50-100 pts | Aumenta la frecuencia de disparo al atacar en picado. |
+
+
 
 
 - Jefe final:
