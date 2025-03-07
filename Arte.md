@@ -25,13 +25,28 @@ The next two images are flyers, one from the USA and the other from Japan. In ad
 
 ## Sprites
 
-[Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/starship), on this file contains the player sprites, including the main ship, the variables of the starship, the objects and starship effect. 
+Our spritesheets are organized into four categories: Enemies, Explosions, Ship & Objects, and Stage & Backgrounds.
 
-[Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/start) This file contains the levels and the final boss.
+### Enemies
+This section contains the sprites of the enemies that appear in Stage 1 and Stage 2, along with their respective animations and visual effects. Each stage has its own folder for better organization.
 
-[Click Here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/Explosion) This file contains the explosions and effects, such as animations for when a ship or enemy is destroyed, among others.
+* [Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/Enemies) to see the enemy sprites for Stage 1 and Stage 2
 
-[Click Here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/Enemies) At least, this file contain the enemies on stage 1 and stage 2
+### Explosions
+Here you’ll find all explosion effects and animations, including the destruction effects for both enemies and the player’s ship.
+
+* [Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/Explosion) to see explosion and effect sprites
+
+### Ship & Objects
+This section includes the sprites of the player's ship, along with collectible objects, special effects, and other gameplay-related elements.
+
+* [Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/starship) to see the ship and object sprites
+
+### Stage & Backgrounds
+This file contains the stage elements, such as backgrounds and environmental effects. It includes the background graphics for each stage and other visual details.
+
+* [Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/start) to see stage and background sprites
+
 
 ## Level Art
 
