@@ -22,8 +22,6 @@ While the player is playing, the interface displays important information.
 - Current Level (Indicates which round you are currently playing)
 Ship Status (Visually shows if the ship is fused (Double or Triple))
 
-![image](https://github.com/user-attachments/assets/02ffd5e6-2f30-4529-aace-cfe4f73b4074)
-
 4. And finally we have the game over menu
 When you lose all your lives, a screen appears with several options.
 - Final Score (Shows the total points you got in the game)
@@ -39,6 +37,8 @@ The game's HUD is simple and provides essential information to the player withou
 - Current Level: Usually located at the bottom center and shows the number of the phase the player is currently on. It also allows the player to see the progress during the game.
 - Dual Ship Indicator (if applicable): Appears when ship merging is activated and indicates that the player has achieved a dual ship upgrade. It helps the player visualize a strategy for having more firepower.
 - Temporary Visual Cues: Displayed on screen based on context (e.g. "Ready" before starting) and communicate important events. Keeps the player engaged without interrupting the action.
+
+![foto score asenyalat](https://github.com/user-attachments/assets/fd64723f-4472-4500-9bed-2dce5be3f77d)
 
 ## Sprites
 The sprites in galaga '90 fulfill several key functions to satisfy the player. These sprites include visual elements that display game information without interfering with the main function.
