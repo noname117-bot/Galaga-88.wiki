@@ -4,7 +4,7 @@ The menus in Galaga '90 are quite simple and follow the classic style of arcade 
 ![image](https://github.com/user-attachments/assets/f2b83bff-9a19-4185-b3dd-306a7c0284b7)
 
 ![Captura de pantalla 2025-03-07 085003](https://github.com/user-attachments/assets/965b60e1-73e4-4f80-bb5e-d3ebb691a7c1)
-.com/user-attachments/assets/f2b83bff-9a19-4185-b3dd-306a7c0284b7)
+
 
 When starting the game, the title screen displays several options for the player:
 - Start Game (Start a new game from level 1)
