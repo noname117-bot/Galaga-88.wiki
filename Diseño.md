@@ -29,6 +29,23 @@ Cuando una nave está intentando ser capturada y el jugador consigue derrotar a 
 Los enemigos en Galaga són variopintas y con distintas funciones, tamaños y colores. Los principales enemigos són las Bees (naves azules), las butterflies (naves rosas) y el Boss Galaga (el jefe). Las Bees, e mueven en patrones más sencillos que las mariposas, pero en niveles altos pueden volverse más agresivas. Las butterflies realizan ataques en picado con patrones predecibles, pero su velocidad aumenta en niveles avanzados, pueden usar un rayo tractor para capturar la nave del jugador, si la nave capturada es rescatada, el jugador obtiene una nave doble con más poder de ataque, 
 suelen estar en la parte superior de la formación enemiga y requieren dos disparos para ser eliminadas.
 
+| **Nivel** | **Enemigo**          | **Color**       | **Puntos (en formación)** | **Puntos (en ataque)** | **Comportamiento** |
+|-----------|----------------------|----------------|---------------------------|------------------------|--------------------|
+| 1         | **Boss Galaga**  | **Nivel** | **Enemigo**          | **Color**       | **Puntos (en formación)** | **Puntos (en ataque)** | **Comportamiento** |
+|-----------|----------------------|----------------|---------------------------|------------------------|--------------------|
+| 1         | **Boss Galaga**       | Verde/Azul     | 400 pts                   | 800 pts                | Usa rayo tractor para capturar la nave del jugador. Necesita 2 disparos para ser destruido. |
+| 1         | **Butterfly (Mariposa)** | Roja/Rosa     | 80 pts                    | 160 pts                | Se mueve en patrones de vuelo curvados y ataca en picado. |
+| 1         | **Bee (Abeja)**       | Azul           | 50 pts                    | 100 pts                | Más predecible, pero puede disparar mientras desciende. |
+| 2         | **Boss Galaga**       | Verde/Azul     | 400 pts                   | 800 pts                | Más agresivo, puede capturar la nave más rápido. |
+| 2         | **Butterfly (Mariposa)** | Roja/Rosa     | 80 pts                    | 160 pts                | Se mueve más rápido que en el nivel 1. |
+| 2         | **Bee (Abeja)**       | Azul           | 50 pts                    | 100 pts                | Aumenta la frecuencia de disparo al atacar en picado. |
+     | Verde/Azul     | 400 pts                   | 800 pts                | Usa rayo tractor para capturar la nave del jugador. Necesita 2 disparos para ser destruido. |
+| 1         | **Butterfly (Mariposa)** | Roja/Rosa     | 80 pts                    | 160 pts                | Se mueve en patrones de vuelo curvados y ataca en picado. |
+| 1         | **Bee (Abeja)**       | Azul           | 50 pts                    | 100 pts                | Más predecible, pero puede disparar mientras desciende. |
+| 2         | **Boss Galaga**       | Verde/Azul     | 400 pts                   | 800 pts                | Más agresivo, puede capturar la nave más rápido. |
+| 2         | **Butterfly (Mariposa)** | Roja/Rosa     | 80 pts                    | 160 pts                | Se mueve más rápido que en el nivel 1. |
+| 2         | **Bee (Abeja)**       | Azul           | 50 pts                    | 100 pts                | Aumenta la frecuencia de disparo al atacar en picado. |
+
 
 - Jefe final:
 
