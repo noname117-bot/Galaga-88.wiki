@@ -15,7 +15,10 @@ As similar games we have:
 
 ![image](https://github.com/user-attachments/assets/53cda41f-e3fa-436b-8369-f0985917e420)
 
-- Gyruss (1983)
+- Gyruss (1983)--> Gyuss is a shoot 'em up video game created by Konami in 1983. The game is a kind of mix between Galaga and Tempest. In the story of the game, the Solar System begins to suffer the invasion of a kind of alien worms. You have to free each of the planets of the Solar System until you reach Earth. After having freed each planet, a bonus level appears that is reminiscent of those in Galaga.
+
+![image](https://github.com/user-attachments/assets/3d8347d8-5295-45a4-a36d-5ac791cda860)
+
 
 Then there are games inspired by Galaga '90:
 - Super Stardust HD (2007)
