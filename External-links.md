@@ -6,3 +6,4 @@
 - RetroGames. "Galaxian - Nintendo NES system". https://www.retrogames.cz/play_019-NES.php
 - Arcadeología. "Galaga". https://arcadeologia.es/es/maquinas/galaga-23.html
 - Arcadeología. "Gyruss". https://arcadeologia.es/va/maquines/gyruss-25.html
+- Vandal. "Super Stardust HD PSN". https://vandal.elespanol.com/juegos/ps3/super-stardust-hd-psn/7096#p-41
