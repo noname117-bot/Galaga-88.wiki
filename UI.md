@@ -34,6 +34,11 @@ When you lose all your lives, a screen appears with several options.
 - Return to Title Screen (Return to the main menu)
 ![Final score](https://github.com/user-attachments/assets/05dcf0d3-f5ad-4b4d-86f5-48c3dd4bb7dc)
 
+![final score total](https://github.com/user-attachments/assets/3d5da35e-a757-4248-963d-79a3307ac6e6)
+(https://github.com/user-attachments/assets/05dcf0d3-f5ad-4b4d-86f5-48c3dd4bb7dc)
+
+
+
 
 ## HUD analysis
 
