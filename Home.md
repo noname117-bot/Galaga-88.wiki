@@ -4,14 +4,13 @@ Galaga '88 is a Japanese shoot 'em up arcade game, also known as Galaga '90 in t
 
 The game takes place in space, where players control a starship tasked with defending against waves of alien enemies who attack with bombs, formations, and other dangerous strategies. This game introduced significant improvements over its predecessors, including enhanced graphics, more detailed starships, and a variety of new enemies.
 
-![Galaga '90 (U) 2025-02-25 22 57 02](https://github.com/user-attachments/assets/90ab5637-2ae1-44c2-b102-7e09339834a6)
-
 ![galaga88](https://github.com/user-attachments/assets/4b425d52-435d-498f-955f-313f2bf35cbc)
 
-
 While the game was released as Galaga '88 in Japan, it was renamed Galaga '90 for the U.S. market. Despite the different titles, the two versions are the same game.
+![Galaga '90 (U) 2025-02-25 22 57 02](https://github.com/user-attachments/assets/90ab5637-2ae1-44c2-b102-7e09339834a6)
 
 # Team Members
+
 * Luana Alemán 
 [github](https://github.com/luanaaleman)
 
