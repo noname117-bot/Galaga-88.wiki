@@ -30,7 +30,7 @@ Our spritesheets are organized into four categories: Enemies, Explosions, Ship &
 ### Enemies
 This section contains the sprites of the enemies that appear in Stage 1 and Stage 2, along with their respective animations and visual effects. Each stage has its own folder for better organization.
 
-* [Click here](SpritesGalaga/Enemies) to see the enemy sprites for Stage 1 and Stage 2
+* [Click here](https://github.com/noname117-bot/Galaga-88/tree/0f41dfdf3c7500fe088d0525e40a5e566dac6779/SpritesGalaga/Enemies) to see the enemy sprites for Stage 1 and Stage 2
 
 ### Explosions
 Here you’ll find all explosion effects and animations, including the destruction effects for both enemies and the player’s ship.
