@@ -27,7 +27,7 @@ The principal objective is control a starship to confront an swarm of aliens tha
 
 
 
-## Índice
+## Index
 1. [Análisis General](https://github.com/noname117-bot/Space_Invaders/wiki/Analisis-General)
 
 2. [Diseño](https://github.com/noname117-bot/Space_Invaders/wiki/Dise%C3%B1o)
