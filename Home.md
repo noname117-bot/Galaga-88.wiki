@@ -7,7 +7,7 @@ The principal objective is control a starship to confront an swarm of aliens tha
 
 ![Galaga '90 (U) 2025-02-25 22 57 02](https://github.com/user-attachments/assets/90ab5637-2ae1-44c2-b102-7e09339834a6)
 
-***
+
 ## Team Members
 * Luana Alemán 
 (cuenta github)
