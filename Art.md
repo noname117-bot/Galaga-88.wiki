@@ -30,22 +30,22 @@ Our spritesheets are organized into four categories: Enemies, Explosions, Ship &
 ### Enemies
 This section contains the sprites of the enemies that appear in Stage 1 and Stage 2, along with their respective animations and visual effects. Each stage has its own folder for better organization.
 
-* [Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/Enemies) to see the enemy sprites for Stage 1 and Stage 2
+* [Click here](SpritesGalaga/Enemies) to see the enemy sprites for Stage 1 and Stage 2
 
 ### Explosions
 Here you’ll find all explosion effects and animations, including the destruction effects for both enemies and the player’s ship.
 
-* [Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/Explosion) to see explosion and effect sprites
+* [Click here](SpritesGalaga/Explosion) to see explosion and effect sprites
 
 ### Ship & Objects
 This section includes the sprites of the player's ship, along with collectible objects, special effects, and other gameplay-related elements.
 
-* [Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/starship) to see the ship and object sprites
+* [Click here](SpritesGalaga/starship) to see the ship and object sprites
 
 ### Stage & Backgrounds
 This file contains the stage elements, such as backgrounds and environmental effects. It includes the background graphics for each stage and other visual details.
 
-* [Click here](https://github.com/noname117-bot/Galaga-88/tree/sprites/SpritesGalaga/start) to see stage and background sprites
+* [Click here](SpritesGalaga/start) to see stage and background sprites
 
 
 ## Level Art
