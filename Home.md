@@ -1,17 +1,11 @@
-## **Game title**
-![image](https://github.com/user-attachments/assets/b1062289-09c6-481a-818b-d21dea9c29d5)
-
-
-***
+## **GALAGA 88/90**
 
 Galaga 2 is a Japanese shoot'em up arcade game released in 1987  created by  Namco, and is the third sequel of  Galaxian, follow by Galaga and Gaplus. 
 
 The features improve significantly better since the last series's game, including the background, enemies, and the details of the starship. 
 The principal objective is control a starship to confront an swarm of aliens that attacks us with bombs and acting as kamikaze. Furthermore there are a "Galaga Boss". 
 
-![image](https://github.com/user-attachments/assets/a49cbbdf-34b7-4c8f-9a7d-676b1e08bf3a)
-
-
+![Galaga '90 (U) 2025-02-25 22 57 02](https://github.com/user-attachments/assets/90ab5637-2ae1-44c2-b102-7e09339834a6)
 
 ***
 ## Team Members
