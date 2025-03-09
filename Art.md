@@ -35,31 +35,38 @@ This section contains the sprites of the enemies that appear in Stage 1 and Stag
 ### Explosions
 Here you’ll find all explosion effects and animations, including the destruction effects for both enemies and the player’s ship.
 
-* [Click here](SpritesGalaga/Explosion) to see explosion and effect sprites
+* [Click here](https://github.com/noname117-bot/Galaga-88/tree/0f41dfdf3c7500fe088d0525e40a5e566dac6779/SpritesGalaga/Explosion) to see explosion and effect sprites
 
 ### Ship & Objects
 This section includes the sprites of the player's ship, along with collectible objects, special effects, and other gameplay-related elements.
 
-* [Click here](SpritesGalaga/starship) to see the ship and object sprites
+* [Click here](https://github.com/noname117-bot/Galaga-88/tree/0f41dfdf3c7500fe088d0525e40a5e566dac6779/SpritesGalaga/starship) to see the ship and object sprites
 
 ### Stage & Backgrounds
 This file contains the stage elements, such as backgrounds and environmental effects. It includes the background graphics for each stage and other visual details.
 
-* [Click here](SpritesGalaga/start) to see stage and background sprites
+* [Click here](https://github.com/noname117-bot/Galaga-88/tree/0f41dfdf3c7500fe088d0525e40a5e566dac6779/SpritesGalaga/start) to see stage and background sprites
 
 
 ## Level Art
 
 At the beginning of the game, a brief animation plays where the ship takes off from the bottom of the screen against a starry space background that remains static.
 
+![letras_start](https://github.com/user-attachments/assets/852c8eef-1505-4a45-a774-9d9aaa1ea790)
+
 After the takeoff, a short transition effect occurs where the ship disappears momentarily, leaving only the space visible on screen. A few seconds later, the ship reappears in its initial position in space, and finally, the announcement for the first level is displayed on the screen.
 
 ### Stage 1 
 
-When the stage 1 starts, the starship goes to the initial position, later the first enemies start to appear on the edges and going to the central position at least appears more enemies to attack the starship. 
-Other feature that is notable is on the right corner a tiny sign that means on what level we are, but on the left side we find two starships, in that case only player, if we play as two players we only find a one starship. 
-The background as the same as the principal animation, we find another object to give more profundity to the screen and more credibility to the history of the game. 
+At first glance, the background in Galaga '90 may seem simple, but a starlit sky set against a black backdrop creates a clear space where the player's ship, enemies, and projectiles stand out sharply.
 
+Beyond the stars, the design includes details like nebulas and space stations, adding depth without overwhelming the screen. A key feature is the large space station on the right side of the level, which breaks the uniformity of the dark background and provides a sense of context and scale. This element suggests that the battle is not taking place in an infinite void but within a larger, interconnected universe.
+
+We can also observe that at the bottom of the screen at the start of the level, the spaceship takes center stage. Its design stands out against the dark background, making it easy to see and allowing the player to control it with precision at all times.
+
+Likewise, enemies appear from the edges of the screen, following dynamic attack patterns. Their vibrant and colorful design contrasts with the dark background, enabling the player to anticipate their movements and react effectively.
+
+![Galaga '90 (U) 2025-03-09 16 01 44](https://github.com/user-attachments/assets/9f3db244-cd51-43bf-99d3-1d3c1b1f63ad)
 
 
 ### Stage 2
