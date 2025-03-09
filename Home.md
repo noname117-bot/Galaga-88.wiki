@@ -7,6 +7,7 @@ The game takes place in space, where players control a starship tasked with defe
 ![galaga88](https://github.com/user-attachments/assets/4b425d52-435d-498f-955f-313f2bf35cbc)
 
 While the game was released as Galaga '88 in Japan, it was renamed Galaga '90 for the U.S. market. Despite the different titles, the two versions are the same game.
+
 ![Galaga '90 (U) 2025-02-25 22 57 02](https://github.com/user-attachments/assets/90ab5637-2ae1-44c2-b102-7e09339834a6)
 
 # Team Members
