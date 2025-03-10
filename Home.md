@@ -24,15 +24,15 @@ While the game was released as Galaga '88 in Japan, it was renamed Galaga '90 fo
 
 
 # Index
-1. [General Analysis](https://github.com/noname117-bot/Space_Invaders/wiki/Analisis-General)
+1. [General Analysis](https://github.com/noname117-bot/Galaga-88/wiki/1.General-Analysis)
 
-2. [Design](https://github.com/noname117-bot/Space_Invaders/wiki/Dise%C3%B1o)
+2. [Design](https://github.com/noname117-bot/Galaga-88/wiki/2.Design)
 
-3. [UI](https://github.com/noname117-bot/Space_Invaders/wiki/UI)
+3. [UI](https://github.com/noname117-bot/Galaga-88/wiki/3.UI)
  
-4. [Audio](https://github.com/noname117-bot/Space_Invaders/wiki/Audio)
+4. [Audio](https://github.com/noname117-bot/Galaga-88/wiki/4.Audio)
 
-5. [Art](https://github.com/noname117-bot/Space_Invaders/wiki/Arte)
+5. [Art](https://github.com/noname117-bot/Galaga-88/wiki/5.Art)
 
-6. [External Links](https://github.com/noname117-bot/Galaga-88/wiki/External-links) 
+6. [External Links](https://github.com/noname117-bot/Galaga-88/wiki/6.External-links) 
 
